@@ -41,7 +41,7 @@ python scripts/refs_crossref.py Manuscript.docx
 
 **Claude Code**
 ```bash
-git clone https://github.com/<you>/manuscript-review-loop
+git clone https://github.com/johnhnguyen2000-hash/manuscript-review-loop
 cp -r manuscript-review-loop/manuscript-review-loop ~/.claude/skills/
 ```
 Restart Claude Code, then ask: *"Use manuscript-review-loop on my letter at <path> for <journal>."*
